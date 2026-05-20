@@ -8,5 +8,11 @@ body,
 
 body {
   margin: 0;
-  background-color: #000;
+  background-color: #000000;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
 }
